@@ -1,0 +1,58 @@
+# Production defaults. Every environment-specific value and every secret comes from an environment variable.
+# Run locally with:  mvn spring-boot:run -Dspring-boot.run.profiles=dev   (in-memory H2, generated admin password)
+spring:
+  application:
+    name: portfolio-api
+  threads:
+    virtual:
+      enabled: true              # Java 21 virtual threads for request handling
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/portfolio}
+    username: ${DB_USERNAME:portfolio}
+    password: ${DB_PASSWORD:}
+    hikari:
+      maximum-pool-size: ${DB_POOL_SIZE:5}
+  jpa:
+    open-in-view: false          # no lazy loading outside the service layer
+    hibernate:
+      ddl-auto: validate         # Flyway owns the schema; Hibernate only checks it matches
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+  cache:
+    cache-names: portfolio
+  jackson:
+    deserialization:
+      fail-on-null-for-primitives: false   # a field left out of the JSON gets its default (false / 0)
+
+server:
+  port: ${PORT:8080}
+  forward-headers-strategy: native   # trust X-Forwarded-For from the host's proxy, for the real client IP
+  compression:
+    enabled: true
+    mime-types: application/json,text/html,text/css,application/javascript
+
+portfolio:
+  admin:
+    username: ${ADMIN_USERNAME:admin}
+    password: ${ADMIN_PASSWORD:}           # required outside the dev profile
+  jwt:
+    secret: ${JWT_SECRET:}                 # required outside the dev profile; at least 32 characters
+    issuer: portfolio-api
+    ttl: 2h
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:https://bhawnasingh3010.github.io}
+  login:
+    max-failures: 5                        # per client IP, then locked out for the window below
+    lockout: 15m
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      probes:
+        enabled: true

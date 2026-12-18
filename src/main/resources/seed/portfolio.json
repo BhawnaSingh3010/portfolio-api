@@ -1,0 +1,102 @@
+{
+  "profile": {
+    "fullName": "Bhawna Singh",
+    "headline": "Java Backend Developer",
+    "statusText": "Open to Java Backend opportunities",
+    "heroLead": "Java Backend Developer with ~3 years of experience engineering production-grade RESTful APIs and Spring Boot microservices: multi-tenant ERP platforms, subscription billing engines and secure, low-latency backends that real users depend on every day.",
+    "about": "I'm an Associate Software Engineer at Goorbit Technology, where I own backend development end to end: system design, API contracts, persistence, security, containerisation and production deployment.\n\nMy core stack is Java and Spring Boot with Spring Data JPA and Hibernate: multi-tenant architecture with strict data isolation, layered Controller-Service-Repository design, JPA/Hibernate performance tuning (N+1 elimination, fetch strategies, indexing), stateless JWT authentication with RBAC, and Docker-based CI/CD releases on AWS.\n\nI follow SOLID principles, keep transactional boundaries explicit, and measure success in numbers: lower latency, fewer manual steps and fewer production surprises.",
+    "focus": "Java · Spring Boot · REST APIs",
+    "location": "Noida, India",
+    "email": "bhawna.singh3022@gmail.com",
+    "linkedinUrl": "https://www.linkedin.com/in/bhawna-singh-93b2a81a0/",
+    "githubUrl": "https://github.com/BhawnaSingh3010",
+    "experienceYears": "~3",
+    "openToWork": true,
+    "typedPhrases": [
+      "scalable RESTful APIs",
+      "Spring Boot microservices",
+      "multi-tenant ERP systems",
+      "secure JWT + RBAC auth",
+      "tuned JPA/Hibernate data layers",
+      "cloud-ready apps on AWS"
+    ]
+  },
+  "stats": [
+    { "value": "100+", "label": "Production REST APIs delivered", "sortOrder": 1 },
+    { "value": "~3 yrs", "label": "Backend engineering experience", "sortOrder": 2 },
+    { "value": "<200 ms", "label": "API response times under load", "sortOrder": 3 },
+    { "value": "20–30%", "label": "Faster APIs via SQL & JPA tuning", "sortOrder": 4 }
+  ],
+  "experience": [
+    {
+      "title": "Associate Software Engineer",
+      "company": "Goorbit Technology Pvt Ltd",
+      "location": "Noida, India",
+      "period": "Apr 2024 – Present",
+      "sortOrder": 1,
+      "bullets": [
+        "Designed and delivered 100+ production-grade RESTful APIs in Java and Spring Boot using a layered Controller–Service–Repository architecture, DTO mapping and centralized exception handling (@ControllerAdvice).",
+        "Built scalable multi-tenant ERP, subscription, billing and customer management microservices following SOLID principles, owning backend development from system design to production deployment.",
+        "Resolved Hibernate N+1 queries with fetch joins and entity graphs, tuned lazy/eager loading and SQL indexing, improving API response time by 20–30%.",
+        "Implemented stateless JWT authentication via a custom Spring Security filter chain and method-level RBAC (@PreAuthorize) across 10+ secured endpoints.",
+        "Containerized Spring Boot services with Docker and shipped them through CI/CD pipelines with Maven builds, ensuring reliable, repeatable releases."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Multi-Tenant ERP Platform",
+      "summary": "A modular ERP backend serving multiple educational institutions, with tenant-aware data access, strict per-institution data isolation and a unified academic management module.",
+      "status": "IN PRODUCTION",
+      "visible": true,
+      "sortOrder": 1,
+      "metrics": [
+        { "value": "−30%", "label": "onboarding time" },
+        { "value": "<200ms", "label": "response under load" },
+        { "value": "−40%", "label": "manual ops effort" }
+      ],
+      "highlights": [
+        "Multi-tenant architecture with tenant-aware data access and isolated data per institution",
+        "Enrolment, session scheduling and course assignment modules on normalized relational schemas and JPA entity relationships",
+        "Server-side pagination and sorting (Spring Data Pageable), dynamic filtering and response caching on high-traffic APIs",
+        "Hibernate N+1 elimination with fetch joins and entity graphs, lazy/eager tuning and SQL indexing"
+      ],
+      "tags": ["Java", "Spring Boot", "Spring Data JPA", "Hibernate", "MySQL", "Docker"]
+    },
+    {
+      "title": "Subscription, Billing & Customer Management",
+      "summary": "A unified backend for subscriptions, rule-based billing, invoicing and customer management, with loosely coupled service layers and stateless JWT security.",
+      "status": "IN PRODUCTION",
+      "visible": true,
+      "sortOrder": 2,
+      "metrics": [
+        { "value": "−35%", "label": "inter-service deps" },
+        { "value": "+25%", "label": "billing accuracy" },
+        { "value": "5+", "label": "pricing tiers" }
+      ],
+      "highlights": [
+        "Rule-based billing with configurable pricing models and automated tax rules",
+        "Automated invoice generation and real-time payment tracking in @Transactional workflows for data consistency",
+        "Stateless JWT authentication via a custom Spring Security filter chain and method-level RBAC (@PreAuthorize)",
+        "Cut manual billing configuration effort by 40%"
+      ],
+      "tags": ["Java", "Spring Boot", "Spring Security", "JWT", "SQL"]
+    }
+  ],
+  "skillGroups": [
+    { "name": "Languages & Frameworks", "sortOrder": 1, "skills": ["Java", "SQL", "Spring Boot", "Spring MVC", "Spring Security", "Spring Data JPA", "Hibernate", "JPA", "JPQL", "JWT"] },
+    { "name": "Backend & Architecture", "sortOrder": 2, "skills": ["Microservices", "RESTful API Design", "Multi-Tenant Architecture", "System Design", "SOLID Principles", "Caching", "Distributed Systems", "Scalable Systems", "Event-Driven Architecture"] },
+    { "name": "Datastores", "sortOrder": 3, "skills": ["MySQL", "PostgreSQL", "Redis"] },
+    { "name": "Cloud & DevOps", "sortOrder": 4, "skills": ["AWS (EC2, S3, RDS, IAM, EKS, CloudWatch)", "Docker", "Jenkins", "CI/CD Pipelines", "Maven"] },
+    { "name": "Developer Tools", "sortOrder": 5, "skills": ["Git", "GitHub", "Postman", "Swagger", "JIRA", "SAS"] },
+    { "name": "CS Fundamentals", "sortOrder": 6, "skills": ["Data Structures & Algorithms", "DBMS", "Operating Systems", "HTML", "CSS", "OOPs"] }
+  ],
+  "achievements": [
+    { "title": "Smart India Hackathon (Internal)", "description": "Ranked 2nd out of 50+ teams for innovative solution design and rapid prototyping.", "icon": "🏆", "sortOrder": 1 },
+    { "title": "ICOTET 2024: Research Paper", "description": "Authored and presented a peer-reviewed research paper at an international technical conference on emerging engineering research.", "icon": "📄", "sortOrder": 2 },
+    { "title": "Java Spring Boot Certification", "description": "Udemy: Spring Framework, REST API development, dependency injection and microservices architecture.", "icon": "🎓", "sortOrder": 3 }
+  ],
+  "education": [
+    { "degree": "B.Tech in Information Technology", "institution": "Ajay Kumar Garg Engineering College (AKTU), Ghaziabad", "period": "2020 – 2024", "grade": "CGPA 7.4", "sortOrder": 1 }
+  ]
+}

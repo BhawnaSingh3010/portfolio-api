@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Portfolio Admin</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<section id="login-view" class="center" hidden>
+  <form id="login-form" class="card narrow">
+    <h1>Portfolio Admin</h1>
+    <p class="muted">Sign in to edit bhawnasingh3010.github.io</p>
+    <label>Username <input name="username" autocomplete="username" required></label>
+    <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+    <button type="submit" class="primary">Sign in</button>
+    <p id="login-error" class="error" role="alert"></p>
+  </form>
+</section>
+
+<section id="app-view" hidden>
+  <header class="topbar">
+    <strong>Portfolio Admin</strong>
+    <nav id="tabs" aria-label="Sections"></nav>
+    <button id="logout" type="button">Sign out</button>
+  </header>
+  <main class="wrap">
+    <div class="row">
+      <h2 id="section-title"></h2>
+      <button id="add" type="button" class="primary">+ Add</button>
+    </div>
+    <p id="section-hint" class="muted"></p>
+    <div id="content"></div>
+  </main>
+</section>
+
+<dialog id="editor">
+  <form id="editor-form" method="dialog">
+    <h2 id="editor-title"></h2>
+    <div id="editor-fields"></div>
+    <p id="editor-error" class="error" role="alert"></p>
+    <div class="row end">
+      <button type="button" id="editor-cancel">Cancel</button>
+      <button type="submit" class="primary" id="editor-save">Save</button>
+    </div>
+  </form>
+</dialog>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="admin.js"></script>
+</body>
+</html>

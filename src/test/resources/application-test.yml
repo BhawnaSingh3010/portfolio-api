@@ -1,0 +1,18 @@
+# Test-only values. These are not real credentials and are never used outside the test suite.
+spring:
+  datasource:
+    url: jdbc:h2:mem:test-${random.uuid};MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""
+
+portfolio:
+  admin:
+    username: admin
+    password: test-password-123
+  jwt:
+    secret: test-only-jwt-secret-that-is-at-least-32-bytes
+  cors:
+    allowed-origins: https://bhawnasingh3010.github.io
+  login:
+    max-failures: 3
+    lockout: 15m
